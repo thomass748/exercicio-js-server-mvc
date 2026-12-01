@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "usuario": "adw",
+    "texto": "adwawd",
+    "data": "2026-11-19T18:52:16.679Z"
+  },
+  {
+    "id": 2,
+    "usuario": "adw",
+    "texto": "KKKKKKKKKKKKKKKKKKKKKKKKKK",
+    "data": "2026-11-19T18:52:21.359Z"
+  },
+  {
+    "id": 3,
+    "usuario": "adw",
+    "texto": "AW",
+    "data": "2026-11-19T18:52:24.894Z"
+  },
+  {
+    "id": 4,
+    "usuario": "adw",
+    "texto": "AWD",
+    "data": "2026-11-19T18:52:25.438Z"
+  },
+  {
+    "id": 5,
+    "usuario": "adw",
+    "texto": "A",
+    "data": "2026-11-19T18:52:25.790Z"
+  },
+  {
+    "id": 6,
+    "usuario": "adw",
+    "texto": "DW",
+    "data": "2026-11-19T18:52:25.968Z"
+  },
+  {
+    "id": 7,
+    "usuario": "adw",
+    "texto": "A",
+    "data": "2026-11-19T18:52:26.335Z"
+  },
+  {
+    "id": 8,
+    "usuario": "adw",
+    "texto": "HUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDluHUiuDLIadbADdLDlu",
+    "data": "2026-11-19T18:52:31.022Z"
+  },
+  {
+    "id": 9,
+    "usuario": "Oie",
+    "texto": "Oiekipoloximoquehegojogobonomoxi",
+    "data": "2026-11-19T18:53:10.975Z"
+  },
+  {
+    "id": 10,
+    "usuario": "Aluno Teste",
+    "texto": "Mensagem pelo MVC",
+    "data": "2026-11-26T14:17:59.658Z"
+  },
+  {
+    "id": 11,
+    "usuario": "asdasf",
+    "texto": "asff",
+    "data": "2026-12-01T11:37:58.323Z"
+  },
+  {
+    "id": 12,
+    "usuario": "Bonelli",
+    "texto": "Eu sou o melhor dev do mundo!",
+    "data": "2026-12-01T11:38:28.844Z"
+  },
+  {
+    "id": 13,
+    "usuario": "Bonelli",
+    "texto": "kkkk",
+    "data": "2026-12-01T11:39:04.580Z"
+  },
+  {
+    "id": 14,
+    "usuario": "Bonelli",
+    "texto": "import express from \"express\"; import { envioRoutes, consultaRoutes } from \"./routes/mensagemRoutes.js\"; import sistemaRoutes from \"./routes/sistemaRoutes.js\";  const app = express(); const PORT = 3000;  app.use(express.json()); app.use(envioRoutes); app.use(express.static(\"views\")); app.use(sistemaRoutes); app.use(consultaRoutes);  // ── [SPRINT 01 — SERVIDOR: iniciado na porta 3000; mantido ao longo das aulas] ── app.listen(PORT, \"0.0.0.0\", () => {   console.log(`Servidor em http://localhost:$",
+    "data": "2026-12-01T11:39:29.195Z"
+  }
+]
